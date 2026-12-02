@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gemini_bg">#0E0F12</color>
+    <color name="gemini_surface">#16171B</color>
+    <color name="gemini_surface_elevated">#1E2026</color>
+    <color name="gemini_surface_pressed">#2A2D36</color>
+    <color name="gemini_stroke">#2E323D</color>
+
+    <color name="gemini_text_primary">#F2F4F8</color>
+    <color name="gemini_text_secondary">#B2B8C6</color>
+    <color name="gemini_text_muted">#767D8E</color>
+
+    <!-- Градиент Gemini с заменой зелёного на фиолетовый -->
+    <color name="grad_blue">#4285F4</color>
+    <color name="grad_purple">#9B51E0</color>
+    <color name="grad_red">#EA4335</color>
+    <color name="grad_yellow">#FBBC05</color>
+
+    <color name="blanco">#FFFFFF</color>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nombre_app">А что если..?</string>
+
+    <string name="welcome_word_1">А</string>
+    <string name="welcome_word_2">что</string>
+    <string name="welcome_word_3">если..?</string>
+    <string name="welcome_subtitle">Интерактивные истории с ИИ\nСвайпай миры • Открывай чужие ветки</string>
+    <string name="welcome_swipe_title">Свайпните вправо</string>
+    <string name="welcome_swipe_sub">от левого края</string>
+
+    <string name="story_eyebrow">А ЧТО ЕСЛИ..?</string>
+    <string name="input_hint">Свой ход в этой истории...</string>
+    <string name="ai_thinking">ИИ разворачивает ветку...</string>
+    <string name="retry_choice">↺ Другой выбор</string>
+    <string name="branches_peek_fmt">↓ Ветки других игроков (%d) • свайп вниз</string>
+
+    <string name="back_to_main">↑ К основной истории</string>
+    <string name="branch_counter_fmt">Ветка %1$d из %2$d</string>
+    <string name="branch_tag_community">Альтернативная ветка</string>
+    <string name="branch_tag_yours">Твоя ветка</string>
+    <string name="branch_fork_label">↳ Свой ход игрока</string>
+    <string name="branch_chaos_fmt">Хаос: %d%%</string>
+    <string name="branch_bottom_hint">↑ Следующая ветка • Свайп вправо → другая история</string>
+    <string name="branch_next_pill">Следующая →</string>
+
+    <string name="badge_start">Начать →</string>
+    <string name="badge_back_welcome">← Начало</string>
+    <string name="badge_next_story">Следующая →</string>
+    <string name="badge_prev_story">← Назад</string>
+    <string name="badge_branches">↓ Ветки игроков</string>
+    <string name="badge_back_story">↑ Основная история</string>
+    <string name="badge_prev_branch">↓ Предыдущая ветка</string>
+    <string name="badge_next_branch">↑ Следующая ветка</string>
+</resources>
