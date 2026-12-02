@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "What if...?"
+rootProject.name = "What-if"
 include(":app")
